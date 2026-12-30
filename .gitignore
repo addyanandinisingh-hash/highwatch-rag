@@ -1,0 +1,18 @@
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS files
+.DS_Store
+
+# Generated vector indexes and data
+data/index/
+data/nimbus_sample_data/
